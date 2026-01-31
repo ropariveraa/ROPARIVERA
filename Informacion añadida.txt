@@ -1,0 +1,2 @@
+style=text-decoration:none ( lo he añadido para que a la hora de poner un enlace no se quede en azul y el subrayado por abajo)
+style="position:absolute; top:530px; left:1080px;" width = "20%"><div style="position:absolute; top:728px; left:1210px;"></div> (lo he añadido para que las imágenes y textos que ponga se alineen donde yo quiera dando unas coordenadas)
